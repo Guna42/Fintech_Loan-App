@@ -1,6 +1,6 @@
 # Moneyview Fintech Android App (Java + Kotlin)
 
-An interview-ready, multi-module Android fintech application inspired by **Moneyview's** lending, UPI, and wealth superapp ecosystem.
+An  multi-module Android fintech application inspired by **Moneyview's** lending, UPI, and wealth superapp ecosystem.
 
 ## Modules
 
@@ -10,4 +10,4 @@ An interview-ready, multi-module Android fintech application inspired by **Money
 - **`core-data` (Kotlin + Java Contract)**: Room offline-first cache (`AppDatabase`), OkHttp `IdempotencyInterceptor` & `MockFintechInterceptor`, `suspendCancellableCoroutine` bridge over Java UPI callbacks (`UpiRepository`), and `AnalyticsLogger.java` implemented by `FintechAnalyticsTracker.kt`.
 - **`app` (Kotlin + Jetpack Compose + Hilt)**: Onboarding & PAN KYC, Superapp Dashboard with Earned Wage Access (Jify-style), Loan Offer customizer + KFS + EMI Repayment Tracker, UPI Pay & History with `DEEMED` status polling, 24K Digital Gold live ticker, and FD Marketplace.
 
-See [INTERVIEW_PREP.md](INTERVIEW_PREP.md) for Moneyview-specific architecture and interview walkthrough notes.
+
